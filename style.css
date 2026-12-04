@@ -2,6 +2,13 @@ body {
      font-family: Arial,sans-serif;
       background-color: rgb(8, 6, 6);
 } 
+ .Welcome-title {
+       text-align:center !important;
+        width: 100%;
+         display: block !important;
+          margin-left: auto;
+           margin-right: auto;
+ }
 #home { 
     min-height: 500px;
      display: flex;
@@ -65,7 +72,7 @@ background-color:var(--bs-bg)
 }
 #gallery img {
        width:32%;
-        height: 250px;
+        height: 100px;
          object-fit: cover;
           display: flex;
            justify-content:flex-start; 

@@ -62,8 +62,8 @@ body {
 }
  /*gallery section*/
 #gallery {
-       background-color:bs-bg var(--bs-inverse-bg-subtle);
-background-color:var(--bs-bg)
+       background-color: bs-bg var(--bs-inverse-bg-subtle);
+        background-color: var(--bs-bg);
 }
 #gallery h2 {
        width: 100px;

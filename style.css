@@ -1,22 +1,36 @@
 body {
      font-family: Arial,sans-serif;
       background-color: rgb(8, 6, 6);
-}  
-/*--center Welcomr -title*/
-
- .Welcome.tilte {
-       text-align: center;
-        width: 100%;
-         display: flex;
-          min-height: 60vh;
-           margin:auto;
-            align-items: center;
- }
-#home { 
-    min-height: 500px;
-     display: flex;
-      align-items: center;
+}   
+/* FORCE Welcome to Bathu to middle */
+header, .hero, .Welcome-title, .welcome-title, h1 {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  width: 100% !important;
 }
+
+.Welcome-title, .welcome-title {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  min-height: 60vh !important;
+}
+ 
+#home {
+  background-image: url('bathu-home.jpg');
+  background-size: cover; 
+  background-position: center;
+   min-height: 80vh;
+    display: flex;
+     justify-content: center;
+      align-items: center;
+       text-align: center;
+        color: black;
+
+}
+
+
 #home h1 {
      font-size: 45px; 
      font-weight: bold;  
